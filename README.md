@@ -20,7 +20,7 @@
     <img src="https://s3.amazonaws.com/cms.ipressroom.com/286/files/20248/66e1dfd33d63321cc50eada6_5+6+7+Cappuccino+Blast_680x510+3/5+6+7+Cappuccino+Blast_680x510+3_38b6d1b5-0c85-4c51-a21b-787e78e3c490-prv.png" 
     <figcaption>
       Sweet Enthusiast/ Devourer: 
-      <span class="small">I'm a big fan of sweets and caffeine with one of my favorite sweet treats being a cappuccino blast from baskin robbins.</span>
+      <span class="small">I'm a big fan of sweets and caffeine with one of my favorite sweet treats being a cappuccino blast from baskin robbins (Also my amigo Emmanuel Garcia likes these too)</span>
     </figcaption>
   </figure>
 </section>
